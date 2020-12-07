@@ -32,4 +32,4 @@ $ sudo apt install npm
 - Shelf/jest-mongodb;
 - Env-cmd;
 - Jest;
-- Supertest;
+- Supertest.
