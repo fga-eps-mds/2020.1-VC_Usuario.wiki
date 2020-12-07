@@ -1,1 +1,1 @@
-Welcome to the 2020.1-VC_Usuario wiki!
+ O Vamos Cuidar é uma aplicação PWA que tem como objetivo auxiliar a UnB na maior agilidade em resolver problemas, sejam eles estruturais, acadêmicos, processuais entre outros, que impactam negativamente o dia a dia da universidade. Com uma plataforma prática e direta, a comunidade universitária pode fazer postagens sobre problemas que enfrentam no cotidiano, e com isto, os gestores podem analisar e tomar as medidas necessárias para resolver esses problemas reportados.
